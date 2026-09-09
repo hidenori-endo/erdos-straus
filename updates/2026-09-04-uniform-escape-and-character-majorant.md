@@ -215,3 +215,13 @@ characters are needed.  It verifies normalized escape at most two on every commo
 survivor through `p<10^8`, but does not prove the resulting cross-layer conjecture.
 The further [inverse escape audit](2026-09-04-inverse-escape-and-retro-capture.md) proves a
 character-or-sparse-support dichotomy and formulates the exact retro-capture conjecture.
+
+## 2026-09-09 follow-up
+
+[Maximal-kernel compression](2026-09-09-two-primary-kernel-compression.md) proves that
+only distinct kernels of odd characters of power-of-two order are needed, and counts
+them exactly. However, Lemma 15 there also proves that even the quadratic-character
+assignments alone have `log(count)/L(D) -> infinity`. Thus a fixed-base `exp(O(L(D)))`
+bound cannot be obtained by independently counting all local kernel assignments.
+This does not rule out restricting to assignments realizable by a common prime or
+using weighted analytic estimates instead of their unweighted count.

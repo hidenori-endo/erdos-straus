@@ -16,4 +16,7 @@
 
 These are retained as negative results and failure modes, not as proof components.
 
+2026-09-09: quotient transport は実験上の優先度低下のみであり、数学的反証はない。
+分類先とパスは維持し、該当ファイルで旧断定を撤回した。
+
 2026-09-03: k=35 pure-support 定理候補は箱の訂正で live に戻した（[live/k35-pure-support-theorem.md](../live/k35-pure-support-theorem.md)）。

@@ -6,7 +6,8 @@
 > whether miss states can be transported between induced shifts in a quotient where
 > persistence is impossible
 
-を測定で検証した。**結論は否定的**である。輸送すべき invariant は存在しない。
+を測定で検討した。二変数相関から積極的な支持は得られなかったが、
+**invariant の不存在は証明されていない**（2026-09-09訂正）。
 同じ検証の副産物として、exact box の最小 hit shift という、より扱いやすい量が得られた。
 
 再現コード: `code/survivor_nr.cpp`, `code/transport_test.cpp`, `code/residual_corr.cpp`,
@@ -58,7 +59,7 @@ atlas 30 組では `miss ⇔ C_k の全素因子が p-QR (pure)` が証明済み
 known-factor box での最大 rank 17 が **7** に下がる。`C_{k_r}` の素因数分解を要する代わりに
 証拠が短くなる、という交換である。
 
-## 3. 輸送 route の検証（本題）: 依存は残らない
+## 3. 輸送 route の測定（本題）: 較正後の二変数相関は小さい
 
 survivor 7,452 個 × NR rank 0..31 の miss/hit を記録し、二段階で相関を測った
 （`code/residual_corr.cpp`）。
@@ -80,13 +81,12 @@ survivor 7,452 個 × NR rank 0..31 の miss/hit を記録し、二段階で相�
 **(c) 較正モデルの予測精度.** 「最初の 12 rank が全て miss」の件数は独立モデル予測
 **0.01 件**、実測 **0 件**。
 
-つまり induced shift 間の miss の同時構造は、`k_r` の大きさと `d(C_{k_r}²)` の
-2 変数だけで説明し尽くされ、**shift から shift へ運ばれる状態は残っていない**。
+この有限測定では、`k_r` と `d(C_{k_r}²)` で較正した後の二変数相関は小さい。
+ただし、この事実から高次の同時制約や、shift 間に運ばれる状態の不存在は導けない。
 
-> **判定.** quotient transport / persistence-impossible route は棄却する。
-> ある shift での miss は次の shift の miss について（divisor 数を通じた間接的な相関を
-> 除き）何の情報も持たない。輸送すべき invariant が無いので、「persistence が不可能な
-> 商を作る」という形の論法は原理的に立たない。
+> **判定（2026-09-09訂正）.** これは研究優先度についての否定的な実験結果であり、
+> quotient transport / persistence-impossible route の数学的反証ではない。
+> 旧版の「何の情報も持たない」「原理的に立たない」は撤回する。
 > [rejected/quotient-transport-persistence](../hypotheses/rejected/quotient-transport-persistence.md)。
 
 ## 4. 代わりに効いている量: `d(C_k²) / k`
@@ -107,15 +107,15 @@ survivor 7,452 個 × NR rank 0..31 の miss/hit を記録し、二段階で相�
 それでも小さい `k` の方が hit 率の絶対値は圧倒的に高い（`2d/k` が大きいため）。
 
 rank 0..63 の hit 率の総和は 21.3 で、rank を倍にするごとに約 5.8 増える。すなわち
-「external NR 素数を並べたときの期待 hit 回数」は rank について対数的に発散する。
-反例が存在するには `d(C_{k_r}²)` が全ての `r` で同時に小さい必要があり、これは
-`[N, N+R)` の区間の乗法的構造に関する主張である。輸送ではなく **数え上げ**の問題に
-なった、というのが 3 節の判定の裏返しである。
+「external NR 素数を並べたときの期待 hit 回数」の対数的増加を示唆する有限データである。
+無限 rank での発散は未証であり、反例なら全ての約数数が小さいとも導けない。
+大きな約数数でも剰余が偏れば miss し得るため、数え上げで進む場合は
+約数数と指定剰余への分布を同時に制御する必要がある。
 
 ## 5. 副産物: exact box の最小 hit shift
 
 hit 率が小さい `k` に集中している以上、`k` を昇順に総当たりするのが最も効率が良い。
-反例でない hard prime は補題 1 により atlas shift（`k ≤ 59`）で hit するので、
+atlas の pure 条件で除外された hard prime は補題 1 の前提となる同値により atlas shift（`k ≤ 59`）で hit するので、
 「最小 hit shift」の最大値は survivor 上で達成される。`code/min_hit_k.cpp` で
 `p < 10^9` の全 hard prime を走査した（survivor 51,625、未解決 0）。
 
@@ -146,10 +146,11 @@ decade 別の最大値は `10^3`→23, `10^4`→31, `10^5`→59, `10^6`→107, `
 
 ## 6. 次の一手
 
-3 節で輸送が消えたので、残る route は 2 つに絞られる。
+この測定から検討する次の候補を2つ挙げる。輸送型論法を数学的に除外する趣旨ではない。
 
 1. **数え上げ route（推奨）**: 「`d((N+j)²)` が `j = 0..K` の全てで小さい」ことの
-   不可能性を、`k ≤ K` の shift に対する `Div(C_k²) mod k` の分布評価として示す。
+   不可能性を、`k ≤ K` の shift に対する `Div(C_k²) mod k` の分布評価と併せて検討する。
+   ただし「全てで小さい」が反例の必要条件であること自体は未証。
    必要なのは「与えられた剰余類に約数を持つ」型の主張で、算術級数中の約数分布
    （Erdős–Hooley Δ, divisors in APs）の領域に入る。5 節の `K = 107` は
    その主張が要求する `K` の実測上界を与える。
@@ -159,5 +160,6 @@ decade 別の最大値は `10^3`→23, `10^4`→31, `10^5`→59, `10^6`→107, `
 
 いずれも finite sieve では閉じない（parity barrier）点は
 [09-03 の bottleneck](2026-09-03-global-local-classification-and-next-bottleneck.md)
-と変わらない。変わったのは、**非 sieve な最終論法が満たすべき形が「輸送」ではなく
-「区間 `[N, N+K]` の約数の剰余分布」に確定した**ことである。
+と変わらない。区間 `[N, N+K]` の約数の剰余分布は有用な研究候補だが、
+最終論法の形がこれに確定したわけではない。
+訂正の論理的根拠は [2026-09-09 更新 §6](2026-09-09-two-primary-kernel-compression.md#6-既存資料の推論を修正する) を参照。

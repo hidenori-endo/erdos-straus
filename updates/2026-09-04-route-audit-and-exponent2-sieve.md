@@ -175,3 +175,12 @@ This route uses the exact closed form of Theorem 3 and explains both the observe
 certificates and the increasing sieve dimension.  Unlike quotient transport, it now has
 the concrete exact-layer Theorem 5, the all-fixed-layer Theorem 7, and a falsifiable next
 target: growing `D` with uniform constants.
+
+## 2026-09-09 follow-up: assignments compatible with the shared prime
+
+[The shared-prime audit](2026-09-09-shared-prime-character-compatibility.md) reduces the
+4096 assignments to 256 per hard class using mandatory factors 3, 5, and 7. It proves
+that each remaining assignment is locally admissible at every fixed finite sieve cutoff,
+and supplies 29 explicitly verified primes realizing all 1536 class/assignment pairs.
+This improves the union's candidate count, not the exponent `11/2`. Realizability of
+every assignment does not rule out reducing overlaps in the union.

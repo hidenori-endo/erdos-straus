@@ -18,7 +18,7 @@ minK(p) := min { k ≡ 3 (mod 4) : Div(C_k²) mod k が -1/4 または -C_k を�
 ## 根拠
 
 `p < 10^9` の hard prime を全数走査した（`code/min_hit_k.cpp`、survivor 51,625、未解決 0）。
-反例でない hard prime は
+atlas の pure 条件で除外された hard prime は
 [補題 1](../../updates/2026-09-04-transport-verdict-and-min-hit-shift.md#1-反例条件の言い換え証明済み部分のみから従う)
 より atlas shift（`k ≤ 59`）で hit するので、最大値は survivor 上で達成される。
 
@@ -42,3 +42,7 @@ hit 率は `2 d(C_k²) / k` に従い、`k` が大きいところではこの等
 「`d((N+j)²)` が `j = 0..K` の全てで小さく、かつ `Div((N+j)²) mod (4j+3)` が
 2 つの指定剰余を避け続ける」ことの不可能性。算術級数中の約数分布の問題であり、
 finite sieve では parity barrier に当たる。`K = 107` は要求される `K` の実測上界。
+
+注意（2026-09-09）: 大きい約数数だけから指定剰余への hit は導けない。
+したがって「反例なら全 shift の約数数が小さい」は未証であり、上の数え上げ目標には
+約数数と剰余分布を同時に扱う必要がある。`107` は既存の有限走査の上界で、全称上界ではない。

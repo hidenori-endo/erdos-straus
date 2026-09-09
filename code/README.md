@@ -151,7 +151,7 @@ smallest-prime-factor 篩で `C_k` を分解する。
 - `transport_test.cpp`: rank ごとの hit 率を等分布モデル `2 d(C_k²)/k` と比較し、
   生の miss 相関行列を出す。
 - `residual_corr.cpp`: `(k, d(C_k²))` の 2 次元ビンで miss 確率を較正し、残差相関と
-  独立モデルの予測精度を出す。**輸送 route の棄却根拠**。
+  独立モデルの予測精度を出す。輸送 route の数学的棄却にはならない（09-09訂正）。
 - `min_hit_k.cpp`: survivor の最小 hit shift `minK(p)` を全数で求める。
 
 ~~~sh
@@ -183,6 +183,36 @@ g++ -O2 -std=c++20 code/tradeoff.cpp        -o /tmp/tradeoff        && /tmp/trad
 
 `cert_complexity 1000000000` は約 75 秒で hard 1,587,581 / 最大 cert 395 / 幾何平均 17.2。
 `tradeoff` の `D=1` 行は「`p+4` が `3 (mod 4)` の素因子を持つか」と一致する（補題 2）。
+
+## 2026-09-09 極大 kernel の独立検算
+
+`two_primary_kernels.py` は標準ライブラリだけを使い、法 `4d` の全部分群を列挙して
+極大回避部分群の分類、2-primary torsion による個数公式、最小 escape の保存、
+stabilizer の商での成長上限を検査する。
+
+~~~sh
+python3 code/two_primary_kernels.py --dmax 32 --samples 128
+~~~
+
+今回の実行は 32 群・28,756 列で全検査通過。
+手書きの全域証明と計算の範囲は [09-09 更新](../updates/2026-09-09-two-primary-kernel-compression.md) を参照。
+
+## 2026-09-09 共通素数による9層の割当検査
+
+`shared_prime_assignments.py` は指数2の9層の odd real characters を直接列挙し、
+強制素因子3・5・7で各hard classの割当を4096から256へ削減する。
+`p<10^7` の実行では20,513素数・184,617層を直接の約数判定と照合し、
+残る全1536割当に実素数による実現例を得た。
+
+~~~sh
+python3 -B code/shared_prime_assignments.py --limit 10000000 --sieve-cutoff 101
+python3 -B code/shared_prime_assignments.py --verify-certificates code/shared_prime_certificates.json
+~~~
+
+2番目は、チェックイン用の29素数の証明書を、探索のSPF篩とは独立な試し割りで検査する。
+`--limit 4174250 --certificate-json` は証明書を再生成して標準出力に出す。
+数え上げの証明、有限cutoffでの局所両立性、論理和の重複との区別は
+[共通素数の更新](../updates/2026-09-09-shared-prime-character-compatibility.md) を参照。
 
 ## 2026-09-04 層の同定コード
 

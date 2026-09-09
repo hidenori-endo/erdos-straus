@@ -27,7 +27,7 @@
 - [2026-09-03 global local classification と次の bottleneck](updates/2026-09-03-global-local-classification-and-next-bottleneck.md)
 - [2026-09-03 h=1, k=23 thin state](updates/2026-09-03-h1-k23-thin-state.md)
 - [2026-09-04 adaptive external-NR factor forcing](updates/2026-09-04-adaptive-nr-factor-forcing.md)
-- [2026-09-04 quotient transport route の棄却と最小 hit shift](updates/2026-09-04-transport-verdict-and-min-hit-shift.md)
+- [2026-09-04 quotient transport の測定と最小 hit shift（棄却の断定は09-09訂正）](updates/2026-09-04-transport-verdict-and-min-hit-shift.md)
 - [2026-09-04 証拠複雑度と恒等式階層](updates/2026-09-04-certificate-complexity.md)
 - [2026-09-04 層 D=2,4,8 の同定](updates/2026-09-04-layer-identification.md)
 - [2026-09-04 proof route の監査と指数2層 sieve](updates/2026-09-04-route-audit-and-exponent2-sieve.md)
@@ -35,6 +35,8 @@
 - [2026-09-04 uniform escape の反例と character majorant](updates/2026-09-04-uniform-escape-and-character-majorant.md)
 - [2026-09-04 補約数による target 正規化とcross-layer監査](updates/2026-09-04-complement-normalization-and-cross-layer-audit.md)
 - [2026-09-04 inverse escape 補題とretro-capture予想](updates/2026-09-04-inverse-escape-and-retro-capture.md)
+- [2026-09-09 極大 kernel による2-primary圧縮と証明ルート監査](updates/2026-09-09-two-primary-kernel-compression.md)
+- [2026-09-09 共通素数の制約: 9層の256割当と全実現証明書](updates/2026-09-09-shared-prime-character-compatibility.md)
 
 ## 再現コード
 
