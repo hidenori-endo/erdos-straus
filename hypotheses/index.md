@@ -2,6 +2,8 @@
 
 ## Live / usable
 
+- [同時残余の平均 escape](live/average-escape.md): D=8,9で平均2未満、D=10では法10080の72合同類中67類で平均2未満を計算機支援証明。全予算への一様化は未証。
+
 - [Type II bound](live/typeII-bound.md): p >= 11k - 36。会話内では無条件結果として扱う。
 - [Type I H bound](live/typeI-H-bound.md): H = d(b-a)^2 >= 22 と上側k bound。
 - [Unique Peak candidate](live/unique-peak-candidate.md): 本リポジトリ内で保留している未検証候補。
@@ -33,5 +35,6 @@
 - [Large defect contradiction](rejected/large-defect-contradiction.md)
 - [Target-position correlation](rejected/target-position-correlation.md)
 - [Quotient transport / persistence-impossible route](rejected/quotient-transport-persistence.md)
+- [Retro-capture / 同時残余の各層で escape ≤ 2](rejected/retro-capture.md): `p=4570564671121` は D=8 まで全失敗し、層 (7,7) で escape 4。算術的反例で棄却。
 
 各ファイルには、状態、主張、根拠、関連ターンを記載する。棄却は「元の着想が何も役立たない」という意味ではなく、単独の証明routeとして成立しないという意味である。

@@ -1,5 +1,48 @@
 # 再現コード
 
+## 2026-09-10 対合による支持集合の被覆
+
+`involution_cover.py` は法 `4d` の対合 `a→-a⁻¹` と、全失敗列の素因子支持を含む
+半サイズ集合の被覆を検査する。各層の被覆数 `2^(φ(4d)/2-1)` と全割当数も計算する。
+
+~~~sh
+python3 -B code/involution_cover.py
+~~~
+
+標準ライブラリのみ。32群・28,756列を検算。
+[固定予算でescape損失を除く証明と、独立総和の限界](../updates/2026-09-10-involution-support-sieve.md)。
+
+## 2026-09-10 平均escapeの完全閉包
+
+`escape_closure.py` は法 `4d, d≤10` で subset-product 集合・上限付きkernel外項数・
+全体積の有限状態を完全閉包する。列長や素数上限を使わず局所escape上界を証明し、
+D=8,9の平均2未満、およびD=10の72合同類中67類での平均2未満を検査する。
+既定モードは標準ライブラリのみ。10,889状態・169,730遷移。
+
+~~~sh
+python3 -B code/escape_closure.py
+uv run --with sympy python -B code/escape_closure.py --sample
+~~~
+
+第2コマンドは200万回の構造指定サンプルであり、完全閉包の証明とは別の有限探索。
+[証明・合同類別上界・残る課題](../updates/2026-09-10-average-escape-and-square-complement.md)。
+
+## 2026-09-10 retro-capture の反例
+
+`retro_capture.py` は `p=4570564671121` の素数性と全因数の素数性を試し割りで確認し、
+`D=8` までの全17層の失敗、層 `(7,7)` の escape 4、層 `(9,27)` からの ES 解を検査する。
+既定モードは標準ライブラリだけで動く。全約数の整数列挙と剰余DPも照合する。
+
+~~~sh
+python3 -B code/retro_capture.py
+uv run --with sympy python code/retro_capture.py --search
+~~~
+
+第2コマンドは固定seedで構造を指定した探索を再現する。
+[証明・全因数分解表・既存予想への影響](../updates/2026-09-10-retro-capture-counterexample.md)。
+
+## 既存の atlas 検証コード
+
 `updates/` と `topics/07` の数値のうち、character annihilation atlas に関わるものを
 再現するための 13 本。既存の会話由来の数値と違い、ここに書かれた値は本リポジトリで
 実行して得たものである。

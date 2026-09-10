@@ -13,6 +13,7 @@
 - [Large defect contradiction](large-defect-contradiction.md)
 - [Target-position correlation](target-position-correlation.md)
 - [Quotient transport / persistence-impossible route](quotient-transport-persistence.md)
+- [Retro-capture / 同時残余の各層で escape ≤ 2](retro-capture.md)
 
 These are retained as negative results and failure modes, not as proof components.
 

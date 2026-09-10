@@ -247,5 +247,6 @@ python3 code/two_primary_kernels.py --dmax 32 --samples 128
 本セッションではその `p<10^9` の走査自体は再実行していない。
 
 残る標的は、圧縮した kernel ごとの少数素因子例外を、共有する `p` と層間差から
-一様に制御することである。retro-capture は引き続き未証であり、今回の一般補題から
-自動的には導かれない。
+一様に制御することである。retro-capture は本稿時点では未証であり、今回の一般補題から
+自動的には導かれない。**09-10追記:** [実素数の反例](2026-09-10-retro-capture-counterexample.md)
+により retro-capture は棄却された。平均型の escape 評価は引き続き未証。

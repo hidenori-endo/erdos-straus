@@ -1,5 +1,10 @@
 # 2026-09-04: higher layers and a finite-group sieve lemma
 
+**2026-09-10 improvement:** [The involution support cover](2026-09-10-involution-support-sieve.md)
+removes the `(log log x)^B_D` factor for every fixed D without an average-escape
+assumption. It uses a larger finite cover; uniformity in growing D remains unproved.
+Theorem 7 below remains a valid weaker bound.
+
 The next step after the exponent-two character sieve is to handle `d=4,5,7,8`, where
 `(Z/4d Z)^*` has exponent greater than two and the actual prime multiplicities matter.
 The result is that multiplicity does not destroy the sieve route: every miss is still a

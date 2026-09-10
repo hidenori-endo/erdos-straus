@@ -193,4 +193,6 @@ python3 -B code/shared_prime_assignments.py --verify-certificates code/shared_pr
 
 前稿の `log M_D/L(D)->infinity` は独立な全割当の数についての障害であり、
 今回の同一素数による多重実現が示すような論理和の重複を利用する評価までは
-排除していない。高指数層の multiplicity escape と retro-capture は引き続き未証。
+排除していない。高指数層の multiplicity escape の一様評価は引き続き未証。
+**09-10追記:** 本稿時点で未証だった retro-capture は
+[実素数 `p=4570564671121` の反例](2026-09-10-retro-capture-counterexample.md)で棄却された。

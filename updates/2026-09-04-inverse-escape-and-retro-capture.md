@@ -1,5 +1,11 @@
 # 2026-09-04: inverse escape lemma and retro-capture conjecture
 
+**2026-09-10 correction:** The retro-capture conjecture in §3 is now **disproved**.
+The hard prime `p=4570564671121` misses every layer through `D=8`, while
+`b_(7,7)(p)=4`. See the [arithmetic certificate and independent checker](2026-09-10-retro-capture-counterexample.md).
+The finite observations below remain historical observations; §5 cannot be used as an
+unconditional step. The group-theoretic lemmas are not refuted by this example.
+
 This continuation tries to prove the pointwise cross-layer low-escape statement suggested
 by the complement-normalization audit.  The full statement is not proved.  Two useful
 results do emerge:

@@ -37,6 +37,9 @@
 - [2026-09-04 inverse escape 補題とretro-capture予想](updates/2026-09-04-inverse-escape-and-retro-capture.md)
 - [2026-09-09 極大 kernel による2-primary圧縮と証明ルート監査](updates/2026-09-09-two-primary-kernel-compression.md)
 - [2026-09-09 共通素数の制約: 9層の256割当と全実現証明書](updates/2026-09-09-shared-prime-character-compatibility.md)
+- [2026-09-10 retro-capture の算術的反例: D=8 の同時残余で escape 4](updates/2026-09-10-retro-capture-counterexample.md)
+- [2026-09-10 平均escapeの有限予算定理と平方・補約数補題](updates/2026-09-10-average-escape-and-square-complement.md)
+- [2026-09-10 対合による支持集合篩: escape損失の除去と独立総和の限界](updates/2026-09-10-involution-support-sieve.md)
 
 ## 再現コード
 

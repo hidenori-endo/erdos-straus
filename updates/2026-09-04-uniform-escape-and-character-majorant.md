@@ -1,5 +1,10 @@
 # 2026-09-04: uniform escape audit and character-compressed majorant
 
+**2026-09-10 correction:** Escape at most two on every simultaneous survivor layer
+is false beyond the finite range below. The [counterexample `p=4570564671121`](2026-09-10-retro-capture-counterexample.md)
+survives through `D=8` with escape four at `(7,7)`. The weaker positive-proportion or
+averaged target in §5 remains open; it is not disproved by this example.
+
 This update tests the next proposed step after the fixed-budget finite-group sieve: make
 the subgroup escape bound uniform while allowing the layer budget `D` to grow.  The
 outcome has three parts.

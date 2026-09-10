@@ -1,5 +1,7 @@
 # Live hypotheses and results
 
+- [同時残余の平均 escape](average-escape.md)
+
 - [Type II bound](typeII-bound.md)
 - [Type II exact](typeII-exact.md)
 - [Type I e-roster](typeI-e-roster.md)
