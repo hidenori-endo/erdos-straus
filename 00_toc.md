@@ -40,6 +40,7 @@
 - [2026-09-10 retro-capture の算術的反例: D=8 の同時残余で escape 4](updates/2026-09-10-retro-capture-counterexample.md)
 - [2026-09-10 平均escapeの有限予算定理と平方・補約数補題](updates/2026-09-10-average-escape-and-square-complement.md)
 - [2026-09-10 対合による支持集合篩: escape損失の除去と独立総和の限界](updates/2026-09-10-involution-support-sieve.md)
+- [2026-11-30 双線形 parity breaking の検討と外部進捗](updates/2026-11-30-bilinear-parity-assessment.md)
 
 ## 再現コード
 

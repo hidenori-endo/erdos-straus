@@ -1,5 +1,16 @@
 # 再現コード
 
+## 2026-11-30 Type II (j=1) の 1 変数化と box ごとの解の個数
+
+`bilinear_count.py` は `p=4bwe-b-e` を `s≡3 (mod 4), 4((-p) mod s) | s+1` で数え、
+解の復元を assert し、dyadic (b,e) box あたりの最大個数を出す。
+
+~~~sh
+uv run --with numpy python -B code/bilinear_count.py 200000
+~~~
+
+[双線形 parity breaking の検討](../updates/2026-11-30-bilinear-parity-assessment.md)。
+
 ## 2026-09-10 対合による支持集合の被覆
 
 `involution_cover.py` は法 `4d` の対合 `a→-a⁻¹` と、全失敗列の素因子支持を含む
