@@ -44,6 +44,7 @@
 - [2026-11-30 Dahan の Hypothesis T と (b,e) 対称性](updates/2026-11-30-dahan-hypothesis-t.md)
 - [2026-11-30 external-NR の指標部分: 零点のない半平面からの上界](updates/2026-11-30-character-part-unconditional.md)
 - [2026-11-30 構造的 placement: 固定有限族では閉じない (Dickson 下)](updates/2026-11-30-structural-placement.md)
+- [2026-11-30 局所被覆補題 J: 局所 hit は Poisson 的で構造の梃子にならない](updates/2026-11-30-local-cover-lemma-j.md)
 
 ## 再現コード
 

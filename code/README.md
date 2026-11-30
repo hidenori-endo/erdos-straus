@@ -1,5 +1,13 @@
 # 再現コード
 
+## 2026-11-30 局所被覆補題 J
+
+- `local_bad_structure.py`: minK_loc が大きい p の平方剰余・p≡1 (mod q) の偏り (素数と整数)。
+- `local_tail.py`: 整数 p で P(minK_loc>K) の裾と局所傾き (multiprocessing、既定 4 プロセス)。
+- `local_mu.py`: 局所 hit 数の期待値 μ(K)。Poisson 近似 -ln P ≈ μ の確認用。
+- `local_vs_full.py`: 同じ p での本物の minK と minK_loc の比較。
+[局所被覆補題 J](../updates/2026-11-30-local-cover-lemma-j.md)。いずれも標準ライブラリのみ。
+
 ## 2026-11-30 構造的 placement・Dahan T・指標部分
 
 - `structural_placement.py`: 補題 S/L の検査、固定族 (k≤K, d≤D) を全て逃れる素数の探索、局所被覆補題 J の数値。標準ライブラリのみ。
