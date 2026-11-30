@@ -1,5 +1,15 @@
 # 再現コード
 
+## 2026-11-30 構造的 placement・Dahan T・指標部分
+
+- `structural_placement.py`: 補題 S/L の検査、固定族 (k≤K, d≤D) を全て逃れる素数の探索、局所被覆補題 J の数値。標準ライブラリのみ。
+  `python3 -B code/structural_placement.py lemmas` / `search --K 31 --mode pure --want 3` / `verify <p> --K 31 --D 8` / `local`。
+  [構造的 placement](../updates/2026-11-30-structural-placement.md)。
+- `dahan_hypothesis_t_check.py`: Dahan の witness 剰余類の明示式と、非剰余 shift に限った最小 shift の分布。
+  `uv run --with numpy python -B code/dahan_hypothesis_t_check.py`。[Dahan T](../updates/2026-11-30-dahan-hypothesis-t.md)。
+- `nr_rank_bound.py`: M 番目の外部非剰余素数 r_M(p) と log²p の比。標準ライブラリのみ。
+  [指標部分](../updates/2026-11-30-character-part-unconditional.md)。
+
 ## 2026-11-30 Type II (j=1) の 1 変数化と box ごとの解の個数
 
 `bilinear_count.py` は `p=4bwe-b-e` を `s≡3 (mod 4), 4((-p) mod s) | s+1` で数え、

@@ -41,6 +41,9 @@
 - [2026-09-10 平均escapeの有限予算定理と平方・補約数補題](updates/2026-09-10-average-escape-and-square-complement.md)
 - [2026-09-10 対合による支持集合篩: escape損失の除去と独立総和の限界](updates/2026-09-10-involution-support-sieve.md)
 - [2026-11-30 双線形 parity breaking の検討と外部進捗](updates/2026-11-30-bilinear-parity-assessment.md)
+- [2026-11-30 Dahan の Hypothesis T と (b,e) 対称性](updates/2026-11-30-dahan-hypothesis-t.md)
+- [2026-11-30 external-NR の指標部分: 零点のない半平面からの上界](updates/2026-11-30-character-part-unconditional.md)
+- [2026-11-30 構造的 placement: 固定有限族では閉じない (Dickson 下)](updates/2026-11-30-structural-placement.md)
 
 ## 再現コード
 
