@@ -1,5 +1,10 @@
 # 再現コード
 
+## 2026-12-21 Short Egyptian fractions §4 との比較
+
+- `short_ef_residue.py`: ES の約数条件 d | (px)², d ≡ −px (mod 4x−p) で、「余り 0」と「小さい余り」の件数を比べる。
+[ATG と Short Egyptian fractions](../updates/2026-12-21-short-egyptian-fractions.md)。標準ライブラリのみ。
+
 ## 2026-11-30 局所被覆補題 J
 
 - `local_bad_structure.py`: minK_loc が大きい p の平方剰余・p≡1 (mod q) の偏り (素数と整数)。
